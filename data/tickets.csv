@@ -1,0 +1,6 @@
+ticket_id,customer_name,issue,priority
+101,Ravi,Internet not working,High
+102,Priya,Slow network,Medium
+-5,Anil,Router issue,Low
+104,,Connection problem,High
+105,Meena,Printer not working,Urgent
