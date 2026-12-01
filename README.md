@@ -21,3 +21,11 @@ practical work from the AI Studio 30-Day Bootcamp.
 - README.md - Project documentation
 - .gitignore - Files ignored by Git
 - .env.example - Example environment configuration
+
+## Day 1 Progress
+
+- Installed Python, Git and uv.
+- Created a GitHub repository.
+- Cloned the repository locally.
+- Created a feature branch.
+- Practiced Git add and commit commands.
