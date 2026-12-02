@@ -1,3 +1,4 @@
+
 # AI Studio Bootcamp
 
 ## About
@@ -15,6 +16,11 @@ This repository contains my daily tasks and practical work from the AI Studio 30
 - GitHub
 - VS Code
 - uv
+
+## Project Structure
+- README.md - Project documentation
+- .gitignore - Files ignored by Git
+- .env.example - Example environment configuration
 
 ## Day 1: Setup
 
@@ -111,4 +117,3 @@ Completed 10 business queries, including:
 - `explore_data.py` – Pandas data exploration.
 - `queries.sql` – SQL business queries.
 - `insights.md` – Analysis findings.
-
