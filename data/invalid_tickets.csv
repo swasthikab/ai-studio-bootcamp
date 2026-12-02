@@ -1,0 +1,13 @@
+ticket_id,customer_name,issue,priority,error
+-5,Anil,Router issue,Low,"1 validation error for Ticket
+ticket_id
+  Input should be greater than 0 [type=greater_than, input_value='-5', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/greater_than"
+104,,Connection problem,High,"1 validation error for Ticket
+customer_name
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_too_short"
+105,Meena,Printer not working,Urgent,"1 validation error for Ticket
+priority
+  Input should be 'Low', 'Medium' or 'High' [type=literal_error, input_value='Urgent', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
