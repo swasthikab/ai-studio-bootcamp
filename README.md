@@ -118,3 +118,23 @@ Completed 10 business queries, including:
 - `explore_data.py` – Pandas data exploration.
 - `queries.sql` – SQL business queries.
 - `insights.md` – Analysis findings.
+
+## Day 4 – LLM APIs and Token Economics
+
+### What I Did
+- Built a Python-based CLI chatbot using the Anthropic API.
+- Implemented streaming responses and conversation history.
+- Added system prompts and temperature settings.
+- Implemented retry logic for rate-limit and server errors.
+- Created token usage and estimated cost logging using CSV.
+
+### What I Learned
+- Difference between system and user prompts.
+- How tokens and context windows work.
+- How streaming responses work.
+- How temperature affects AI responses.
+- Why longer conversations increase token usage and cost.
+- How retry mechanisms handle temporary API errors.
+
+### Blocked
+- Live API testing is pending because API credits are not available.
