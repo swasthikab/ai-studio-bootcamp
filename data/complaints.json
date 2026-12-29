@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "complaint": "The MRI machine at City Hospital has stopped working. Patients are waiting for their scans.",
+    "expected": {
+      "equipment": "MRI machine",
+      "urgency": "High",
+      "hospital": "City Hospital",
+      "next_action": "Arrange urgent technical inspection"
+    }
+  },
+  {
+    "id": 2,
+    "complaint": "The air conditioner in the hospital waiting room is making a small noise but is still working.",
+    "expected": {
+      "equipment": "Air conditioner",
+      "urgency": "Low",
+      "hospital": null,
+      "next_action": "Schedule a routine maintenance check"
+    }
+  },
+  {
+    "id": 3,
+    "complaint": "The X-ray machine at Green Hospital is showing an error and needs a technician to inspect it.",
+    "expected": {
+      "equipment": "X-ray machine",
+      "urgency": "Medium",
+      "hospital": "Green Hospital",
+      "next_action": "Arrange a technician inspection"
+    }
+  },
+  {
+    "id": 4,
+    "complaint": "The ventilator at Sunrise Hospital has stopped working for a patient who needs breathing support.",
+    "expected": {
+      "equipment": "Ventilator",
+      "urgency": "High",
+      "hospital": "Sunrise Hospital",
+      "next_action": "Arrange immediate emergency support"
+    }
+  },
+  {
+    "id": 5,
+    "complaint": "The office printer is printing faded pages.",
+    "expected": {
+      "equipment": "Printer",
+      "urgency": "Low",
+      "hospital": null,
+      "next_action": "Schedule printer maintenance"
+    }
+  },
+  {
+    "id": 6,
+    "complaint": "The CT scanner at Metro Hospital has stopped during a scan.",
+    "expected": {
+      "equipment": "CT scanner",
+      "urgency": "High",
+      "hospital": "Metro Hospital",
+      "next_action": "Arrange urgent technical inspection"
+    }
+  },
+  {
+    "id": 7,
+    "complaint": "The ultrasound machine at Lake Hospital has a loose cable.",
+    "expected": {
+      "equipment": "Ultrasound machine",
+      "urgency": "Medium",
+      "hospital": "Lake Hospital",
+      "next_action": "Check and repair the cable"
+    }
+  },
+  {
+    "id": 8,
+    "complaint": "The lights in the hospital corridor are flickering.",
+    "expected": {
+      "equipment": "Lights",
+      "urgency": "Low",
+      "hospital": null,
+      "next_action": "Arrange an electrical inspection"
+    }
+  },
+  {
+    "id": 9,
+    "complaint": "The oxygen supply system at Hope Hospital has failed and patients need oxygen.",
+    "expected": {
+      "equipment": "Oxygen supply system",
+      "urgency": "High",
+      "hospital": "Hope Hospital",
+      "next_action": "Arrange immediate emergency support"
+    }
+  },
+  {
+    "id": 10,
+    "complaint": "The ECG machine at Central Hospital is not recording heart activity.",
+    "expected": {
+      "equipment": "ECG machine",
+      "urgency": "High",
+      "hospital": "Central Hospital",
+      "next_action": "Arrange urgent technical inspection"
+    }
+  },
+  {
+    "id": 11,
+    "complaint": "The refrigerator is making a slight noise but is still cooling.",
+    "expected": {
+      "equipment": "Refrigerator",
+      "urgency": "Low",
+      "hospital": null,
+      "next_action": "Schedule routine maintenance"
+    }
+  },
+  {
+    "id": 12,
+    "complaint": "The anesthesia machine at Royal Hospital is showing a fault before a scheduled operation.",
+    "expected": {
+      "equipment": "Anesthesia machine",
+      "urgency": "High",
+      "hospital": "Royal Hospital",
+      "next_action": "Arrange urgent inspection before use"
+    }
+  },
+  {
+    "id": 13,
+    "complaint": "A wheelchair at City Hospital has a broken wheel.",
+    "expected": {
+      "equipment": "Wheelchair",
+      "urgency": "Medium",
+      "hospital": "City Hospital",
+      "next_action": "Repair or replace the wheel"
+    }
+  },
+  {
+    "id": 14,
+    "complaint": "The blood pressure monitor display is slightly unclear.",
+    "expected": {
+      "equipment": "Blood pressure monitor",
+      "urgency": "Low",
+      "hospital": null,
+      "next_action": "Arrange a display inspection"
+    }
+  },
+  {
+    "id": 15,
+    "complaint": "The dialysis machine at Hope Hospital has stopped during treatment.",
+    "expected": {
+      "equipment": "Dialysis machine",
+      "urgency": "High",
+      "hospital": "Hope Hospital",
+      "next_action": "Arrange emergency technical support"
+    }
+  },
+  {
+    "id": 16,
+    "complaint": "The laboratory centrifuge at Metro Hospital is vibrating unusually.",
+    "expected": {
+      "equipment": "Laboratory centrifuge",
+      "urgency": "Medium",
+      "hospital": "Metro Hospital",
+      "next_action": "Arrange a technician inspection"
+    }
+  },
+  {
+    "id": 17,
+    "complaint": "The office computer is running slowly.",
+    "expected": {
+      "equipment": "Computer",
+      "urgency": "Low",
+      "hospital": null,
+      "next_action": "Schedule routine computer maintenance"
+    }
+  },
+  {
+    "id": 18,
+    "complaint": "The patient monitor at Sunrise Hospital is showing incorrect readings.",
+    "expected": {
+      "equipment": "Patient monitor",
+      "urgency": "High",
+      "hospital": "Sunrise Hospital",
+      "next_action": "Arrange immediate technical support"
+    }
+  },
+  {
+    "id": 19,
+    "complaint": "The surgical lamp at Royal Hospital is not switching on before surgery.",
+    "expected": {
+      "equipment": "Surgical lamp",
+      "urgency": "High",
+      "hospital": "Royal Hospital",
+      "next_action": "Arrange urgent inspection before use"
+    }
+  },
+  {
+    "id": 20,
+    "complaint": "The water dispenser is dispensing water slowly and needs a filter change.",
+    "expected": {
+      "equipment": "Water dispenser",
+      "urgency": "Low",
+      "hospital": null,
+      "next_action": "Replace the filter"
+    }
+  }
+]
