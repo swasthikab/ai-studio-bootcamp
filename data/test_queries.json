@@ -1,0 +1,42 @@
+[
+    {
+        "query": "I want to schedule a hospital visit.",
+        "expected_id": 1
+    },
+    {
+        "query": "How can I cancel my hospital appointment?",
+        "expected_id": 2
+    },
+    {
+        "query": "Can I move my appointment to another date?",
+        "expected_id": 3
+    },
+    {
+        "query": "What documents should I bring for my first visit?",
+        "expected_id": 4
+    },
+    {
+        "query": "What are the hospital visiting hours?",
+        "expected_id": 9
+    },
+    {
+        "query": "Where is the emergency department located?",
+        "expected_id": 11
+    },
+    {
+        "query": "Where can I collect my prescribed medicines?",
+        "expected_id": 14
+    },
+    {
+        "query": "How can I check my blood test results?",
+        "expected_id": 17
+    },
+    {
+        "query": "Can I pay my hospital bill online?",
+        "expected_id": 23
+    },
+    {
+        "query": "How can I get a copy of my medical records?",
+        "expected_id": 29
+    }
+]
