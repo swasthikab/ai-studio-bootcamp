@@ -1,0 +1,32 @@
+
+question,expected_answer,source,page
+"What is the main purpose of hand washing?","Frequent hand washing is the most important measure for reducing transmission.","Hospital_Infection_Control_Manual.pdf",14
+"When should routine hand washing be performed?","After contact with blood, body fluids, secretions, excretions and contaminated items, after removing gloves, and between tasks.","Hospital_Infection_Control_Manual.pdf",14
+"What should be done after accidental skin contamination?","Use antiseptic soap or an alcohol-based disinfectant followed by thorough hand washing.","Hospital_Infection_Control_Manual.pdf",14
+"When are antimicrobial hand washing products recommended?","Before caring for newborns, between patients in high-risk units, and before caring for severely immunocompromised patients.","Hospital_Infection_Control_Manual.pdf",14
+"What is the recommended surgical hand scrub duration in the manual?","The surgical scrub is performed for a minimum of 2 to 3 minutes.","Hospital_Infection_Control_Manual.pdf",14
+"What is the purpose of masks in infection control?","Masks provide barrier protection.","Hospital_Infection_Control_Manual.pdf",15
+"What should be done with sharps containers?","Sharps containers should be discarded when they are three-fourths full.","Hospital_Infection_Control_Manual.pdf",17
+"What is the purpose of isolation precautions?","They help prevent the transmission of infection through appropriate precautions.","Hospital_Infection_Control_Manual.pdf",19
+"What should happen to articles contaminated with infective material?","They must be discarded or bagged and labelled before disposal or handling.","Hospital_Infection_Control_Manual.pdf",20
+"What should be considered when using chlorinating agents for spill management?","The area should be well ventilated.","Hospital_Infection_Control_Manual.pdf",22
+"What is an important practice after each procedure involving devices?","Proper waste segregation and disposal should be followed.","Hospital_Infection_Control_Manual.pdf",25
+"When should peripheral IV catheters be removed according to the manual?","The manual states that peripheral IV catheters should be removed 72 hours after insertion.","Hospital_Infection_Control_Manual.pdf",26
+"How often should pneumatic circuits be changed?","Pneumatic circuits should be changed every 24 to 48 hours.","Hospital_Infection_Control_Manual.pdf",28
+"Who should insert urinary catheters?","Only personnel who know the correct technique of aseptic insertion.","Hospital_Infection_Control_Manual.pdf",31
+"When should surgical wounds be inspected?","Surgical wounds after elective surgery are inspected according to the wound care procedure in the manual.","Hospital_Infection_Control_Manual.pdf",32
+"What is the purpose of disinfectants?","Disinfectants help reduce or eliminate microorganisms on appropriate surfaces and items.","Hospital_Infection_Control_Manual.pdf",35
+"How should stethoscopes be disinfected between patients?","Their surfaces should be disinfected using a 70 percent alcohol-impregnated wipe.","Hospital_Infection_Control_Manual.pdf",45
+"How often should patient bed linen be changed?","Bed linen should be changed daily and whenever it becomes soiled with blood or body fluids.","Hospital_Infection_Control_Manual.pdf",51
+"How should hospital walls be cleaned?","Walls should be washed with a brush using detergent and water once a week.","Hospital_Infection_Control_Manual.pdf",50
+"How should contaminated needles and syringes be discarded?","They should be discarded in puncture-proof containers.","Hospital_Infection_Control_Manual.pdf",66
+"When is food returned to the kitchen discarded?","Food returned to the kitchen is discarded into black bags, and the bags are tied before disposal.","Hospital_Infection_Control_Manual.pdf",68
+"What is one measure used to control infection outbreaks?","Strict hand washing and intensified environmental cleaning and hygiene are control measures.","Hospital_Infection_Control_Manual.pdf",73
+"What should be done when blood or fluid spills occur in the labour room isolation area?","The spill should be immediately decontaminated with 1 percent sodium hypochlorite.","Hospital_Infection_Control_Manual.pdf",75
+"What should healthcare workers do before and after patient contact?","Wash their hands with soap and water before and after patient contact.","Hospital_Infection_Control_Manual.pdf",77
+"What protective equipment should be worn when splashing body substances is anticipated?","Protective eyewear and masks should be worn.","Hospital_Infection_Control_Manual.pdf",80
+"What immediate action is recommended after occupational exposure?","Wash the exposed area with soap and water.","Hospital_Infection_Control_Manual.pdf",83
+"What is the purpose of post-exposure prophylaxis?","It is part of the management process following occupational exposure to help prevent infection.","Hospital_Infection_Control_Manual.pdf",86
+"What is the purpose of staff health work restrictions?","They specify when healthcare workers with certain illnesses or conditions should be excluded from work.","Hospital_Infection_Control_Manual.pdf",89
+"What are the main areas in CSSD?","The CSSD procedure describes separate zones, including the soiled zone and areas for processing and handling supplies.","Hospital_Infection_Control_Manual.pdf",95
+"What should be done when sterilized items are recalled?","CSSD staff should take back the affected items, rewash them and repack them for re-autoclaving.","Hospital_Infection_Control_Manual.pdf",100
